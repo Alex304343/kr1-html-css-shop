@@ -276,51 +276,12 @@ button:disabled:hover {
   transform: translateY(-50%);
 }
 
-.plan__dimension {
-  position: absolute;
-  color: rgb(255 255 255 / 85%);
-}
-
-/* Размерная линия по ширине: над столом */
-.plan__dimension--width {
-  top: 20%;
-  left: 12%;
-  right: 12%;
-  height: 12px;
-  border-top: 1px solid currentcolor;
-  border-left: 1px solid currentcolor;
-  border-right: 1px solid currentcolor;
-}
-
-/* Размерная линия по высоте: справа от стола */
-.plan__dimension--height {
-  top: 33%;
-  right: 6%;
-  height: 34%;
-  width: 12px;
-  border-top: 1px solid currentcolor;
-  border-bottom: 1px solid currentcolor;
-  border-right: 1px solid currentcolor;
-}
-
 .plan__label {
   position: absolute;
   padding: 0 var(--space-sm);
   background: var(--color-plan);
   font-size: 0.85rem;
   white-space: nowrap;
-}
-
-.plan__dimension--width .plan__label {
-  top: -0.8em;
-  left: 50%;
-  transform: translateX(-50%);
-}
-
-.plan__dimension--height .plan__label {
-  top: 50%;
-  right: -10px;
-  transform: translateY(-50%) rotate(90deg);
 }
 
 /* Секции */
